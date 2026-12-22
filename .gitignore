@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+integrated.csv
+results_v*/
+RESULTS_FOR_ANALYSIS.zip
+RESULTS_SMOKE.zip
+RESULTS_BASELINE_ONLY.zip
+reproduced/
+execution*.log
+hardware_info.txt

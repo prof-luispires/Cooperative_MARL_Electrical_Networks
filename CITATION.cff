@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or reproducibility material, please cite this repository."
+title: "Cooperative MARL Electrical Networks: Framework and Reproducibility Materials"
+type: software
+authors:
+  - family-names: Pires
+    given-names: Luis Miguel
+    orcid: "https://orcid.org/0000-0002-2181-6071"
+  - family-names: Fialho
+    given-names: Vitor
+version: "1.0a"
+date-released: 2026-12-22
+repository-code: "https://github.com/prof-luispires/Cooperative_MARL_Electrical_Networks.git"

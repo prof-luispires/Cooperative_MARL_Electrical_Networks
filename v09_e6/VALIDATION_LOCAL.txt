@@ -1,0 +1,24 @@
+E6 local validation, 22/12/2026. CPU replay only; no installed torch/CUDA.
+test_analysis_mock_neural (test_e6.TestE6.test_analysis_mock_neural) ... E6 analysis complete: primary comparison counts {'collapse': 14, 'coverage': 14, 'slot_days': 14}
+ok
+test_job_counts (test_e6.TestE6.test_job_counts) ... ok
+test_partition (test_e6.TestE6.test_partition) ... ok
+test_probabilities (test_e6.TestE6.test_probabilities) ... ok
+test_real_baseline_endpoints (test_e6.TestE6.test_real_baseline_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 16.273s
+
+OK
+E6 planned jobs: 44 = 0 neural + 44 CPU references; 132 partition records
+Run key 95ff8e11d0aecfd2; resumed 0/44; CPU workers=4; GPU workers=0
+1/44 new; neural 0/0, CPU ref 1/44; indicative ETA 1.2 min
+20/44 new; neural 0/0, CPU ref 20/44; indicative ETA 0.1 min
+40/44 new; neural 0/0, CPU ref 40/44; indicative ETA 0.0 min
+44/44 new; neural 0/0, CPU ref 44/44; indicative ETA 0.0 min
+Baseline-only: audit and validation curves complete; no learned-policy comparisons.
+Completed: /workspace/scratch/d46aa38cc89d/v09release/RESULTS_SMOKE.zip
+E6 planned jobs: 44 = 0 neural + 44 CPU references; 132 partition records
+Run key 95ff8e11d0aecfd2; resumed 44/44; CPU workers=4; GPU workers=0
+Baseline-only: audit and validation curves complete; no learned-policy comparisons.
+Completed: /workspace/scratch/d46aa38cc89d/v09release/RESULTS_SMOKE.zip
