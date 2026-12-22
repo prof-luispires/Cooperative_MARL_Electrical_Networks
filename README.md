@@ -102,3 +102,12 @@ The E6 archived execution used two RTX 5080 GPUs and 20 CPU threads. CPU-only ru
 Project repository: https://github.com/prof-luispires/Cooperative_MARL_Electrical_Networks.git
 
 Use `CITATION.cff` to cite the framework. A DOI has not been assigned in this package. The code license remains to be selected by the authors. Source data attribution and terms are in `data/source_metadata.md` and `LICENSE_NOTICE.md`.
+## License
+
+The source code of this framework is released under the MIT License.
+
+Copyright (c) 2026 Luis Miguel Pires and Vitor Fialho.
+
+The original electrical distribution network datasets are provided by E-REDES through its Open Data Portal and remain subject to their respective licensing terms.
+
+Researchers using this framework are kindly requested to cite the associated scientific publication.
